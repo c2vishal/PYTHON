@@ -1,0 +1,2 @@
+import vishal
+vishal.vis()
